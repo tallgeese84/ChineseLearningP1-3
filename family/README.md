@@ -32,6 +32,10 @@ The thematic names, exercises, short texts and response prompts are original pra
 - [MOE previous primary Chinese character list](https://www.moe.gov.sg/-/media/files/primary/2015characterlistprimarychinese.pdf) for upper-primary writing practice. These are difficulty bands, not a claim of exact alignment with a particular school.
 - See [NOTICE.txt](NOTICE.txt) for the Hanzi Writer engine, stroke data and pinyin licences.
 
+### Optional assessment in Mochi
+
+Only Euna’s host registers the [Chinese level check](https://github.com/tallgeese84/Mochi_MathP4-6/blob/main/family/LEVEL.md). The shared classroom checks for the host’s level modules before offering the extra tab. Mochi owns its assessment bank, UI and tests. Completed responses can join the usual review and family backup. Unfinished answers and pen paths are excluded from sync.
+
 ## Maintenance
 
 The canonical classroom lives in the ChineseLearningP1-3 repository. Run `node family/check.cjs` there. Copy the shared Chinese script, CSS, writer and notices with only the selected course files into each host's family directory. Each host references its own versioned copies and includes them in the offline cache. Keep the query version on the script and in the worker in agreement. The script derives the CSS and book versions from its own URL. When publishing an update, change those versions together with the host cache release. The original standalone site has its own service worker scoped to its own caches.
